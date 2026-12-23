@@ -49,3 +49,7 @@ Submit a pull request and the site moderator will approve any edits that improve
 All material on this site is for educational purposes only.
 
 http://ogc.harvard.edu/files/ogc/files/copyright_and_fair_use_a_guide_for_the_harvard_community_0.pdf
+
+# License
+
+The site code is [MIT](LICENSE). © 2026 Brandon Nelson. The papers belong to their authors and publishers.
